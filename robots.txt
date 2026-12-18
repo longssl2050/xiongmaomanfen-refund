@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://longssl2050.github.io/xiongmaomanfen-refund/sitemap.xml
